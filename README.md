@@ -7,7 +7,6 @@
   <img src="https://img.shields.io/badge/Domain-HR%20%26%20People%20Analytics-A100FF?style=for-the-badge&logo=accenture&logoColor=white"/>
   <img src="https://img.shields.io/badge/Dataset-1M%2B%20Records-28A745?style=for-the-badge&logo=databricks&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pages-5%20Dashboard%20Views-E91E63?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge"/>
 </p>
 
 ---
@@ -17,12 +16,6 @@
 This project is a **5-page enterprise-scale Power BI HR analytics solution**, modeled on Accenture India's workforce structure across 15 departments, 12 cities, and 10 job levels. Built on a star-schema data model spanning **over 1 million records** across 6 fact tables, the dashboard delivers end-to-end people analytics — from workforce composition and attrition to compensation, performance, promotions, and an executive-level rollup.
 
 > 💡 *Designed to simulate how a large IT/consulting firm's HR leadership would track headcount health, retention risk, pay equity, and talent development in a single connected report.*
-
----
-
-## 🎥 Project Overview
-
-🎬 Full walkthrough video → [Watch Accenture_India_HR_Analytics_Dashboard.mp4](#)
 
 ---
 
@@ -237,6 +230,3 @@ Global filters available across pages: **Year, Quarter, Department, CourseCatego
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=A100FF&height=100&section=footer&fontColor=white"/>
-</p>
