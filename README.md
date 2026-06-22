@@ -151,29 +151,29 @@ Global filters available across pages: **Year, Quarter, Department, CourseCatego
 ## 💡 Key Insights Uncovered
 
 ### Workforce Overview
-- 🏢 Headcount is evenly spread across all 15 departments, ranging narrowly from **3.2K to 3.5K** employees each — no single department dominates
-- ⚖️ Gender split stands at **60.78% male / 39.22% female**
-- 📉 Hiring trend shows a **decline starting in 2024**, dropping from a peak of 125,259 to 124,417 by 2025
+-  Headcount is evenly spread across all 15 departments, ranging narrowly from **3.2K to 3.5K** employees each — no single department dominates
+-  Gender split stands at **60.78% male / 39.22% female**
+-  Hiring trend shows a **decline starting in 2024**, dropping from a peak of 125,259 to 124,417 by 2025
 
 ### Attrition & Retention
-- 🔴 Overall attrition sits at **16%**, with **84% retention** — a healthy benchmark for a large-scale workforce
-- 👩 Attrition skews slightly more male-driven, with **60.19% of attritions from male employees**
-- 📊 The **largest segment of attrited employees ("Exceeds Expectations")** totals 60,339 — suggesting top performers are also leaving, a key retention risk signal
+-  Overall attrition sits at **16%**, with **84% retention** — a healthy benchmark for a large-scale workforce
+-  Attrition skews slightly more male-driven, with **60.19% of attritions from male employees**
+-  The **largest segment of attrited employees ("Exceeds Expectations")** totals 60,339 — suggesting top performers are also leaving, a key retention risk signal
 
 ### Compensation & Salary
-- 💰 Total payroll stands at **₹165.30 Billion** across 50,000 employees, with a tight average-to-median salary gap (₹3.31M vs ₹3.30M), indicating low pay skew
-- 🏆 The highest individual salary recorded is **₹6.27 Million**
-- 📈 The **"Medium" salary band holds the largest share (42.68%)** of the workforce
+-  Total payroll stands at **₹165.30 Billion** across 50,000 employees, with a tight average-to-median salary gap (₹3.31M vs ₹3.30M), indicating low pay skew
+-  The highest individual salary recorded is **₹6.27 Million**
+-  The **"Medium" salary band holds the largest share (42.68%)** of the workforce
 
 ### Performance & Promotion
-- ⭐ Average performance rating across the org is **3.58 / 5**
-- 🚀 **45,000 employees (90%)** are flagged as high performers, with **12,000 promotion-eligible**
-- 🎓 Training completion rate stands strong at **92.01%**
+-  Average performance rating across the org is **3.58 / 5**
+-  **45,000 employees (90%)** are flagged as high performers, with **12,000 promotion-eligible**
+-  Training completion rate stands strong at **92.01%**
 
 ### Executive Summary
-- 🏅 **SAP** leads department ranking with 3,477 points, closely followed by PMO and Data Science
-- 📚 **Data Science** is the most popular training category at 27.0K completions
-- 📣 **Referral and LinkedIn** are the top two recruitment sources, each contributing ~16.8% of total candidates — recruitment sourcing is highly balanced across all 6 channels
+-  **SAP** leads department ranking with 3,477 points, closely followed by PMO and Data Science
+-  **Data Science** is the most popular training category at 27.0K completions
+-  **Referral and LinkedIn** are the top two recruitment sources, each contributing ~16.8% of total candidates — recruitment sourcing is highly balanced across all 6 channels
 
 ---
 
